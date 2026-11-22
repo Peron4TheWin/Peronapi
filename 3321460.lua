@@ -21,4 +21,4 @@ addtoken(4024630, "17135069641874014023")
 addappid(4193060) -- Crimson Desert - Ultimate Pack
 
 -- travar att voices38
---setManifestid(3321461, "3181503578355214830")
+-- setManifestid(3321461, "3181503578355214830")
