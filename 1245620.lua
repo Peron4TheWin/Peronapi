@@ -1,12 +1,13 @@
 -- Lua provided by SkyAPI 
 -- Game: ELDEN RING
 addappid(1245620, 1, "10f99dee41d0f96e312cf8c574420de0a018b6a26caf4c3e3aefa13cf90c1246")
+-- Main Depots
 addappid(1245621, 1, "5f560fca048a138487e1e634a1e60693a7ad3ae7318c31731d147f16e093f10b")
--- setManifestid(1245621, "8950790353897081369")
+-- setManifestid(1245621, "1925130620768035844")
 addappid(1245623, 1, "b27090a72caa5f3cf2e1f41a81c4bc1c422a6ac277e1cd3a6f1ea68200288d4b")
--- setManifestid(1245623, "8755867293550015179")
+-- setManifestid(1245623, "7249655010843224414")
 addappid(1245624, 1, "e194ce5e5f83c427743781c1708c4bce6683d5d65521059f6e4ca64a8f36f3cd")
--- setManifestid(1245624, "6170913735491975669")
+-- setManifestid(1245624, "4777545061760251630")
 addappid(1922350) -- ELDEN RING - EU Pre-Purchase DLC Bundle
 addappid(2778590) -- ELDEN RING Shadow of the Erdtree Premium Bundle
 addappid(2855530) -- ELDEN RING Shadow of the Erdtree Bonus Gesture
